@@ -1,0 +1,26 @@
+Command: node verifier/run.mjs
+Working directory: <repo-root>\clawhunt-b5-nextjs-booking-task
+Exit code: 0
+
+✔ health endpoint and static page are reachable (883.3493ms)
+✔ services search and sorting are preserved (45.5998ms)
+✔ every returned slot belongs to the requested local date for many time zones (683.7231ms)
+✔ slot query validation rejects bad dates, time zones, limits, and services (97.7039ms)
+✔ cursor pagination covers every slot once and in stable order (435.4103ms)
+✔ idempotency: retries replay, conflicts do not duplicate, and missing key is rejected (218.9454ms)
+✔ concurrent bookings serialize: same key creates one, different keys create exactly one (217.2178ms)
+✔ auth, listing isolation, cancel ownership, and slot release regressions (117.8952ms)
+✔ client forwards the calendar date unchanged and forwards cursor/tz/limit (95.7648ms)
+✔ client sends the Idempotency-Key and auth headers on booking (1.3074ms)
+✔ client surfaces API errors with status and code (0.7878ms)
+✔ handler modules themselves implement local-date filtering (78.5067ms)
+✔ handler modules themselves implement cursor pagination (57.5449ms)
+✔ handler modules themselves require and honor Idempotency-Key (59.5668ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2860.4742
